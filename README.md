@@ -2,6 +2,10 @@
 
 Um servidor MCP (Model Context Protocol) que permite criar issues no GitHub automaticamente a partir de diffs do Git. Desenvolvido por Gustavo Detoni.
 
+<a href="https://glama.ai/mcp/servers/@gustavodetoni/mcp-issue">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@gustavodetoni/mcp-issue/badge" alt="Issue MCP server" />
+</a>
+
 ## Sobre o Projeto
 
 Este projeto é um servidor MCP que oferece ferramentas para:
